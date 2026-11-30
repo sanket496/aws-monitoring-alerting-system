@@ -4,7 +4,18 @@
 Built an AWS monitoring and alerting system to monitor EC2 CPU utilization using Amazon CloudWatch and send automated email notifications through Amazon SNS when CPU usage exceeds a defined threshold.
 
 ## Architecture
-EC2 Instance → Amazon CloudWatch Alarm → Amazon SNS → Email Notification
+
+```mermaid
+flowchart TD
+    A[Amazon EC2 - monitoring-server] -->|CPUUtilization Metric| B[Amazon CloudWatch]
+    B --> C{CPU > 70%}
+    C -->|Yes| D[CloudWatch Alarm]
+    D --> E[Amazon SNS]
+    E --> F[Email Notification]
+    C -->|Normal| G[Alarm OK]
+    H[IAM Role] --> I[Systems Manager Session Manager]
+    I --> A
+    B --> J[CloudWatch Dashboard]
 
 AWS Systems Manager Session Manager was used to securely access and manage the EC2 instance without SSH.
 
