@@ -85,3 +85,13 @@ AWS | EC2 | CloudWatch | SNS | IAM | Systems Manager | Linux | Monitoring | Aler
 
 ## Author
 Sanket Kuchekar
+## Project Screenshots
+
+### CloudWatch Alarm
+![CloudWatch Alarm](cloudwatch-alarm.png)
+
+### CloudWatch Dashboard
+![CloudWatch Dashboard](cloudwatch-dashboard.png)
+
+### SNS Email Alert
+![SNS Email Alert](sns-email-alert.png)
