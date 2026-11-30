@@ -1,3 +1,4 @@
+
 # AWS Monitoring & Alerting System
 
 ## Project Overview
@@ -16,6 +17,7 @@ flowchart TD
     H[IAM Role] --> I[Systems Manager Session Manager]
     I --> A
     B --> J[CloudWatch Dashboard]
+```
 
 AWS Systems Manager Session Manager was used to securely access and manage the EC2 instance without SSH.
 
